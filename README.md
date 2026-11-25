@@ -56,7 +56,7 @@ There is no build step. One HTML file with inline CSS and inline JavaScript, no 
 ## Related
 
 - [embedding-cost-compare](https://0xelitesystem.github.io/embedding-cost-compare/) - what a corpus costs to embed across providers, before you commit. That is the decision before this one. It prices dimensions; this page tells you what a similarity score in one of them means.
-- [rag-chunk-visualizer](https://0xelitesystem.github.io/rag-chunk-visualizer/) - how four chunking strategies actually split your text. Chunking decides what gets embedded; this page measures the vectors that come out.
+- [chunking-strategy-compare](https://0xelitesystem.github.io/chunking-strategy-compare/) - how four chunking strategies actually split your text. Chunking decides what gets embedded; this page measures the vectors that come out.
 - [embeddings-and-vector-search-basics-reference](https://github.com/0xelitesystem/embeddings-and-vector-search-basics-reference) - the concepts, in plain language.
 - [rag-basics-reference](https://github.com/0xelitesystem/rag-basics-reference) - retrieval-augmented generation end to end.
 
